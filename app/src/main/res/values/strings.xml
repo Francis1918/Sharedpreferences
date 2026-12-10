@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">GuardarDatos</string>
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_apellido">Apellido</string>
+    <string name="btn_guardar">Guardar</string>
+    <string name="btn_recuperar">Recuperar</string>
+    <string name="btn_eliminar">Eliminar</string>
+</resources>
